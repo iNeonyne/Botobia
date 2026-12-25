@@ -10,7 +10,7 @@
       "sizeBytes": 16374338,
       "sha256": "d1709b501da63f6dcd68793b4d395f4a53828bb1284971bc73e092ded9dd3d0c"
     },
-    "notes": "Template manifest. Fill sizeBytes and sha256 from the verified APK at release time; empty values mean no release published yet.",
+    "notes": "Botobia v0.1.0 prototype: voxel-clay cube factory, bot expeditions, ammo chain, player-called waves, GitHub updater.",
     "contentPacks": [
       {
         "name": "sample",
