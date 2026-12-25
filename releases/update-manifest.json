@@ -9,8 +9,8 @@
     "minVersionCode": 0,
     "mandatory": false,
     "publishedAt": "2026-12-25",
-    "notes": "Botobia v0.4.5: dome removed, factory floor edge-to-edge, empty plot start, starter kit, build palette machines/belts/power/decor with costs.",
-    "releaseNotes": "Empty-plot sandbox: place kit machines free, extra copies/decor cost mats, ghost/rotate/undo/delete/move. Pack v7 first; APK only on explicit confirm.",
+    "notes": "Botobia v0.4.5: empty-plot sandbox. Small pack v8 first; whole APK only on explicit confirm.",
+    "releaseNotes": "Pack v8 first (574 bytes, minCode 1, applies on v0.4.2/code8 and older). APK is optional/separate and only downloads after UPDATE APK + CONFIRM. Empty-plot sandbox code is in the v0.4.5 APK.",
     "apk": {
       "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/Botobia-v0.4.5.apk",
       "sizeBytes": 22775418,
@@ -19,24 +19,24 @@
     "contentPacks": [
       {
         "name": "data",
-        "version": "7",
-        "sizeBytes": 445,
-        "sha256": "7cdb781d954dc55a8b2f851e5cf98d8ad05a44fc818a0aa289c0aa29fcce8586",
-        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v7.zip",
+        "version": "8",
+        "sizeBytes": 574,
+        "sha256": "0a0b7d77e4aa630dba741411034a92148f77deb698b7585a4eaada4aefb8273e",
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v8.zip",
         "required": false,
-        "minCode": 10
+        "minCode": 1
       }
     ]
   },
   "contentPacks": [
     {
       "name": "data",
-      "version": "7",
-      "sizeBytes": 445,
-      "sha256": "7cdb781d954dc55a8b2f851e5cf98d8ad05a44fc818a0aa289c0aa29fcce8586",
-      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v7.zip",
+      "version": "8",
+      "sizeBytes": 574,
+      "sha256": "0a0b7d77e4aa630dba741411034a92148f77deb698b7585a4eaada4aefb8273e",
+      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v8.zip",
       "required": false,
-      "minCode": 10
+      "minCode": 1
     }
   ],
   "channels": {
@@ -46,8 +46,8 @@
       "minVersionCode": 0,
       "mandatory": false,
       "publishedAt": "2026-12-25",
-      "notes": "Botobia v0.4.5: dome removed, factory floor edge-to-edge, empty plot start, starter kit, build palette machines/belts/power/decor with costs.",
-      "releaseNotes": "Empty-plot sandbox: place kit machines free, extra copies/decor cost mats, ghost/rotate/undo/delete/move. Pack v7 first; APK only on explicit confirm.",
+      "notes": "Botobia v0.4.5: empty-plot sandbox. Small pack v8 first; whole APK only on explicit confirm.",
+      "releaseNotes": "Pack v8 first (574 bytes, minCode 1, applies on v0.4.2/code8 and older). APK is optional/separate and only downloads after UPDATE APK + CONFIRM. Empty-plot sandbox code is in the v0.4.5 APK.",
       "apk": {
         "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/Botobia-v0.4.5.apk",
         "sizeBytes": 22775418,
@@ -56,12 +56,12 @@
       "contentPacks": [
         {
           "name": "data",
-          "version": "7",
-          "sizeBytes": 445,
-          "sha256": "7cdb781d954dc55a8b2f851e5cf98d8ad05a44fc818a0aa289c0aa29fcce8586",
-          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v7.zip",
+          "version": "8",
+          "sizeBytes": 574,
+          "sha256": "0a0b7d77e4aa630dba741411034a92148f77deb698b7585a4eaada4aefb8273e",
+          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v8.zip",
           "required": false,
-          "minCode": 10
+          "minCode": 1
         }
       ]
     },
@@ -71,8 +71,8 @@
       "minVersionCode": 0,
       "mandatory": false,
       "publishedAt": "2026-12-25",
-      "notes": "Botobia v0.4.5: dome removed, factory floor edge-to-edge, empty plot start, starter kit, build palette machines/belts/power/decor with costs.",
-      "releaseNotes": "Empty-plot sandbox: place kit machines free, extra copies/decor cost mats, ghost/rotate/undo/delete/move. Pack v7 first; APK only on explicit confirm.",
+      "notes": "Botobia v0.4.5: empty-plot sandbox. Small pack v8 first; whole APK only on explicit confirm.",
+      "releaseNotes": "Pack v8 first (574 bytes, minCode 1, applies on v0.4.2/code8 and older). APK is optional/separate and only downloads after UPDATE APK + CONFIRM. Empty-plot sandbox code is in the v0.4.5 APK.",
       "apk": {
         "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/Botobia-v0.4.5.apk",
         "sizeBytes": 22775418,
@@ -81,12 +81,12 @@
       "contentPacks": [
         {
           "name": "data",
-          "version": "7",
-          "sizeBytes": 445,
-          "sha256": "7cdb781d954dc55a8b2f851e5cf98d8ad05a44fc818a0aa289c0aa29fcce8586",
-          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v7.zip",
+          "version": "8",
+          "sizeBytes": 574,
+          "sha256": "0a0b7d77e4aa630dba741411034a92148f77deb698b7585a4eaada4aefb8273e",
+          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v8.zip",
           "required": false,
-          "minCode": 10
+          "minCode": 1
         }
       ]
     }
