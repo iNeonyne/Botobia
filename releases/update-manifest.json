@@ -6,11 +6,28 @@
     "version": "0.1.0",
     "versionCode": 1,
     "apk": {
-      "url": "https://github.com/iNeonyne/NeoCube/releases/download/v0.1.0/BotobiaPrototype.apk",
-      "sizeBytes": 0,
-      "sha256": ""
+      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.1.0/BotobiaPrototype.apk",
+      "sizeBytes": 16374338,
+      "sha256": "d1709b501da63f6dcd68793b4d395f4a53828bb1284971bc73e092ded9dd3d0c"
     },
-    "notes": "Template manifest. Fill sizeBytes and sha256 from the verified APK at release time; empty values mean no release published yet."
+    "notes": "Template manifest. Fill sizeBytes and sha256 from the verified APK at release time; empty values mean no release published yet.",
+    "contentPacks": [
+      {
+        "name": "sample",
+        "version": 1,
+        "sizeBytes": 392,
+        "sha256": "2eb3bc4e9f1fe72788b2857d4786b879a1ba897201a69cefc79676bf9bebf1a8",
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.1.0/sample-pack-v1.zip"
+      }
+    ]
   },
-  "contentPacks": []
+  "contentPacks": [
+    {
+      "name": "sample",
+      "version": 1,
+      "sizeBytes": 392,
+      "sha256": "2eb3bc4e9f1fe72788b2857d4786b879a1ba897201a69cefc79676bf9bebf1a8",
+      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.1.0/sample-pack-v1.zip"
+    }
+  ]
 }
