@@ -4,25 +4,25 @@
   "channel": "dev",
   "publishedAt": "2026-12-25",
   "latest": {
-    "version": "0.4.1",
-    "versionCode": 7,
+    "version": "0.4.2",
+    "versionCode": 8,
     "minVersionCode": 0,
     "mandatory": false,
     "publishedAt": "2026-12-25",
-    "notes": "Botobia v0.4.1 Factory Town Hub, UI overlap fix, pack-first updater.",
-    "releaseNotes": "Full factory first: machines, rearrange, production, workshop, storage, expansion/ages. No OUTSIDE screen, no spaceship goal. Small pack first; APK only on explicit confirm.",
+    "notes": "Botobia v0.4.2 dome factory town, models, audio, 60fps, Grand Forge, party guards.",
+    "releaseNotes": "Bigger dome factory town, Blender models in game, belts+power cables, music/SFX, 30/60/120 FPS, pack-first updater. Small pack first; APK only on explicit confirm. LOCAL DRAFT - not published.",
     "apk": {
-      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/Botobia-v0.4.1.apk",
-      "sizeBytes": 19316270,
-      "sha256": "8f54d6d5e80d27e6eb9241b01dc9939e4a5b752735a1a42ceb2053579f317c0d"
+      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/Botobia-v0.4.2.apk",
+      "sizeBytes": 22786078,
+      "sha256": "426b1c2d273eead5b35ed2ca6f261e1f77d1ad94cfd84e706b2f9876f8433381"
     },
     "contentPacks": [
       {
         "name": "data",
-        "version": "3",
-        "sizeBytes": 585,
-        "sha256": "3731825aa4bfc90f6f0246fef908de4b4e7337f81ffa01b0c3ab941b9a41d1b3",
-        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/sample-pack-v3.zip",
+        "version": "4",
+        "sizeBytes": 646,
+        "sha256": "bf920a7c323ff6125076d4818e04d6be65bdcc42f7b303f5e9441b8a2b9814d3",
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/sample-pack-v4.zip",
         "required": false,
         "minCode": 7
       }
@@ -31,60 +31,60 @@
   "contentPacks": [
     {
       "name": "data",
-      "version": "3",
-      "sizeBytes": 585,
-      "sha256": "3731825aa4bfc90f6f0246fef908de4b4e7337f81ffa01b0c3ab941b9a41d1b3",
-      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/sample-pack-v3.zip",
+      "version": "4",
+      "sizeBytes": 646,
+      "sha256": "bf920a7c323ff6125076d4818e04d6be65bdcc42f7b303f5e9441b8a2b9814d3",
+      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/sample-pack-v4.zip",
       "required": false,
       "minCode": 7
     }
   ],
   "channels": {
     "dev": {
-      "version": "0.4.1",
-      "versionCode": 7,
+      "version": "0.4.2",
+      "versionCode": 8,
       "minVersionCode": 0,
       "mandatory": false,
       "publishedAt": "2026-12-25",
-      "notes": "Botobia v0.4.1 Factory Town Hub, UI overlap fix, pack-first updater.",
-      "releaseNotes": "Full factory first: machines, rearrange, production, workshop, storage, expansion/ages. No OUTSIDE screen, no spaceship goal. Small pack first; APK only on explicit confirm.",
+      "notes": "Botobia v0.4.2 dome factory town, models, audio, 60fps, Grand Forge, party guards.",
+      "releaseNotes": "Bigger dome factory town, Blender models in game, belts+power cables, music/SFX, 30/60/120 FPS, pack-first updater. Small pack first; APK only on explicit confirm. LOCAL DRAFT - not published.",
       "apk": {
-        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/Botobia-v0.4.1.apk",
-        "sizeBytes": 19316270,
-        "sha256": "8f54d6d5e80d27e6eb9241b01dc9939e4a5b752735a1a42ceb2053579f317c0d"
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/Botobia-v0.4.2.apk",
+        "sizeBytes": 22786078,
+        "sha256": "426b1c2d273eead5b35ed2ca6f261e1f77d1ad94cfd84e706b2f9876f8433381"
       },
       "contentPacks": [
         {
           "name": "data",
-          "version": "3",
-          "sizeBytes": 585,
-          "sha256": "3731825aa4bfc90f6f0246fef908de4b4e7337f81ffa01b0c3ab941b9a41d1b3",
-          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/sample-pack-v3.zip",
+          "version": "4",
+          "sizeBytes": 646,
+          "sha256": "bf920a7c323ff6125076d4818e04d6be65bdcc42f7b303f5e9441b8a2b9814d3",
+          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/sample-pack-v4.zip",
           "required": false,
           "minCode": 7
         }
       ]
     },
     "stable": {
-      "version": "0.4.1",
-      "versionCode": 7,
+      "version": "0.4.2",
+      "versionCode": 8,
       "minVersionCode": 0,
       "mandatory": false,
       "publishedAt": "2026-12-25",
-      "notes": "Botobia v0.4.1 Factory Town Hub, UI overlap fix, pack-first updater.",
-      "releaseNotes": "Full factory first: machines, rearrange, production, workshop, storage, expansion/ages. No OUTSIDE screen, no spaceship goal. Small pack first; APK only on explicit confirm.",
+      "notes": "Botobia v0.4.2 dome factory town, models, audio, 60fps, Grand Forge, party guards.",
+      "releaseNotes": "Bigger dome factory town, Blender models in game, belts+power cables, music/SFX, 30/60/120 FPS, pack-first updater. Small pack first; APK only on explicit confirm. LOCAL DRAFT - not published.",
       "apk": {
-        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/Botobia-v0.4.1.apk",
-        "sizeBytes": 19316270,
-        "sha256": "8f54d6d5e80d27e6eb9241b01dc9939e4a5b752735a1a42ceb2053579f317c0d"
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/Botobia-v0.4.2.apk",
+        "sizeBytes": 22786078,
+        "sha256": "426b1c2d273eead5b35ed2ca6f261e1f77d1ad94cfd84e706b2f9876f8433381"
       },
       "contentPacks": [
         {
           "name": "data",
-          "version": "3",
-          "sizeBytes": 585,
-          "sha256": "3731825aa4bfc90f6f0246fef908de4b4e7337f81ffa01b0c3ab941b9a41d1b3",
-          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/sample-pack-v3.zip",
+          "version": "4",
+          "sizeBytes": 646,
+          "sha256": "bf920a7c323ff6125076d4818e04d6be65bdcc42f7b303f5e9441b8a2b9814d3",
+          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/sample-pack-v4.zip",
           "required": false,
           "minCode": 7
         }
