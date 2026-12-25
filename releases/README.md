@@ -11,7 +11,7 @@ Botobia is distributed through GitHub Releases only — no Google Play.
    and falls back to the full APK link for code updates.
 
 Manifest URL used by the in-game updater:
-`https://raw.githubusercontent.com/iNeonyne/NeoCube/main/releases/update-manifest.json`
+`https://raw.githubusercontent.com/iNeonyne/Botobia/main/releases/update-manifest.json`
 
 ## For releasing
 
