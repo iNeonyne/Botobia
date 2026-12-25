@@ -3,14 +3,14 @@
   "game": "Botobia",
   "channel": "dev",
   "latest": {
-    "version": "0.1.0",
-    "versionCode": 1,
+    "version": "0.2.0",
+    "versionCode": 2,
     "apk": {
-      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.1.0/BotobiaPrototype.apk",
-      "sizeBytes": 16374338,
-      "sha256": "d1709b501da63f6dcd68793b4d395f4a53828bb1284971bc73e092ded9dd3d0c"
+      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.2.0/BotobiaPrototype.apk",
+      "sizeBytes": 16391902,
+      "sha256": "5dd4e0c1558882bc2fb3412c5c6d2bfa2074c159644c2fb7462bf1b4bd49985c"
     },
-    "notes": "Botobia v0.1.0 prototype: voxel-clay cube factory, bot expeditions, ammo chain, player-called waves, GitHub updater.",
+    "notes": "Botobia v0.2.0 Factory Focus: two screens, factory models, Workshop bot upgrades, Overclock removed.",
     "contentPacks": [
       {
         "name": "sample",
