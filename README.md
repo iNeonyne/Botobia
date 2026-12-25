@@ -62,3 +62,12 @@ your Unity password in chat.
   only interact in range. Performance unchanged (good on POCO X6 Pro).
 - **v0.2** — New-design slice: landscape voxel cube, joystick/tap controls,
   questbook + ship scaffold, Ember Key warp, stress test HUD.
+
+## Botobia
+
+This project is becoming **Botobia** (bot + utopia): clay-diorama top-down
+factory, bots sent outside for materials/parts, factory itself fights.
+Distribution is **GitHub only** (no Google Play) — see
+[`releases/README.md`](releases/README.md) for update instructions.
+Repo name stays `NeoCube` for now; rename later if needed (GitHub redirects).
+Licence: not yet chosen — all rights reserved until a licence file is added.

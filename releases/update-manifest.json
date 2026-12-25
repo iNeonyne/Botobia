@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "game": "Botobia",
+  "channel": "dev",
+  "latest": {
+    "version": "0.1.0",
+    "versionCode": 1,
+    "apk": {
+      "url": "https://github.com/iNeonyne/NeoCube/releases/download/v0.1.0/BotobiaPrototype.apk",
+      "sizeBytes": 0,
+      "sha256": ""
+    },
+    "notes": "Template manifest. Fill sizeBytes and sha256 from the verified APK at release time; empty values mean no release published yet."
+  },
+  "contentPacks": []
+}
