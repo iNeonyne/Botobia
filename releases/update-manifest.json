@@ -1,1 +1,94 @@
-{"channel": "dev", "channels": {"dev": {"apk": {"sha256": "05d85279e39f060c87e40ed41d5e92049013825df08429accb45573d24e28b90", "sizeBytes": 19311754, "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.0/Botobia-v0.4.0.apk"}, "contentPacks": [{"minCode": 5, "name": "data", "required": false, "sha256": "11b66ecb2d26691970ad93f4e78d40bdd52e2c1d52b2bc7d1297686ecac25c71", "sizeBytes": 707, "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.3.1/sample-pack-v2.zip", "version": "2"}], "mandatory": false, "minVersionCode": 3, "notes": "Botobia v0.4.0", "publishedAt": "2026-12-25", "releaseNotes": "Robust updater: queue, pause/resume/cancel, retry, quarantine, channels. Small content packs hot-apply balance/quest/text without reinstall.", "version": "0.4.0", "versionCode": 6}, "stable": {"apk": {"sha256": "4f4d921bfbbda83f564ecd04e9d7e4811e5cdd433b87a2a52e5dc12464f58357", "sizeBytes": 16448998, "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.3.0/BotobiaPrototype.apk"}, "contentPacks": [], "mandatory": false, "minVersionCode": 0, "notes": "Botobia v0.3.0 visual/UI overhaul.", "publishedAt": "2026-12-25", "version": "0.3.0", "versionCode": 4}}, "contentPacks": [{"minCode": 5, "name": "data", "required": false, "sha256": "11b66ecb2d26691970ad93f4e78d40bdd52e2c1d52b2bc7d1297686ecac25c71", "sizeBytes": 707, "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.3.1/sample-pack-v2.zip", "version": "2"}], "game": "Botobia", "latest": {"apk": {"sha256": "05d85279e39f060c87e40ed41d5e92049013825df08429accb45573d24e28b90", "sizeBytes": 19311754, "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.0/Botobia-v0.4.0.apk"}, "mandatory": false, "minVersionCode": 3, "notes": "Botobia v0.4.0 turn-based quest greybox + Debug", "publishedAt": "2026-12-25", "releaseNotes": "Robust updater: queue, pause/resume/cancel, retry, quarantine, channels. Small content packs hot-apply balance/quest/text without reinstall. APK shrunk by high stripping.", "version": "0.4.0", "versionCode": 6}, "publishedAt": "2026-12-25", "schema": 2}
+{
+  "schema": 2,
+  "game": "Botobia",
+  "channel": "dev",
+  "publishedAt": "2026-12-25",
+  "latest": {
+    "version": "0.4.1",
+    "versionCode": 7,
+    "minVersionCode": 0,
+    "mandatory": false,
+    "publishedAt": "2026-12-25",
+    "notes": "Botobia v0.4.1 Factory Town Hub, UI overlap fix, pack-first updater.",
+    "releaseNotes": "Full factory first: machines, rearrange, production, workshop, storage, expansion/ages. No OUTSIDE screen, no spaceship goal. Small pack first; APK only on explicit confirm.",
+    "apk": {
+      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/Botobia-v0.4.1.apk",
+      "sizeBytes": 19316270,
+      "sha256": "8f54d6d5e80d27e6eb9241b01dc9939e4a5b752735a1a42ceb2053579f317c0d"
+    },
+    "contentPacks": [
+      {
+        "name": "data",
+        "version": "3",
+        "sizeBytes": 585,
+        "sha256": "3731825aa4bfc90f6f0246fef908de4b4e7337f81ffa01b0c3ab941b9a41d1b3",
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/sample-pack-v3.zip",
+        "required": false,
+        "minCode": 7
+      }
+    ]
+  },
+  "contentPacks": [
+    {
+      "name": "data",
+      "version": "3",
+      "sizeBytes": 585,
+      "sha256": "3731825aa4bfc90f6f0246fef908de4b4e7337f81ffa01b0c3ab941b9a41d1b3",
+      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/sample-pack-v3.zip",
+      "required": false,
+      "minCode": 7
+    }
+  ],
+  "channels": {
+    "dev": {
+      "version": "0.4.1",
+      "versionCode": 7,
+      "minVersionCode": 0,
+      "mandatory": false,
+      "publishedAt": "2026-12-25",
+      "notes": "Botobia v0.4.1 Factory Town Hub, UI overlap fix, pack-first updater.",
+      "releaseNotes": "Full factory first: machines, rearrange, production, workshop, storage, expansion/ages. No OUTSIDE screen, no spaceship goal. Small pack first; APK only on explicit confirm.",
+      "apk": {
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/Botobia-v0.4.1.apk",
+        "sizeBytes": 19316270,
+        "sha256": "8f54d6d5e80d27e6eb9241b01dc9939e4a5b752735a1a42ceb2053579f317c0d"
+      },
+      "contentPacks": [
+        {
+          "name": "data",
+          "version": "3",
+          "sizeBytes": 585,
+          "sha256": "3731825aa4bfc90f6f0246fef908de4b4e7337f81ffa01b0c3ab941b9a41d1b3",
+          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/sample-pack-v3.zip",
+          "required": false,
+          "minCode": 7
+        }
+      ]
+    },
+    "stable": {
+      "version": "0.4.1",
+      "versionCode": 7,
+      "minVersionCode": 0,
+      "mandatory": false,
+      "publishedAt": "2026-12-25",
+      "notes": "Botobia v0.4.1 Factory Town Hub, UI overlap fix, pack-first updater.",
+      "releaseNotes": "Full factory first: machines, rearrange, production, workshop, storage, expansion/ages. No OUTSIDE screen, no spaceship goal. Small pack first; APK only on explicit confirm.",
+      "apk": {
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/Botobia-v0.4.1.apk",
+        "sizeBytes": 19316270,
+        "sha256": "8f54d6d5e80d27e6eb9241b01dc9939e4a5b752735a1a42ceb2053579f317c0d"
+      },
+      "contentPacks": [
+        {
+          "name": "data",
+          "version": "3",
+          "sizeBytes": 585,
+          "sha256": "3731825aa4bfc90f6f0246fef908de4b4e7337f81ffa01b0c3ab941b9a41d1b3",
+          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.1/sample-pack-v3.zip",
+          "required": false,
+          "minCode": 7
+        }
+      ]
+    }
+  }
+}
