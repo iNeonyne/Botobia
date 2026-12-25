@@ -56,3 +56,14 @@ the cube — walk, mine and pinch at each level and note where FPS drops.
 
 Licence: Unity Personal via signed-in Unity ID (Hub/CLI). Never share
 your Unity password in chat.
+
+## Changelog
+
+### v0.2 — prototype APK built (2026-12-25)
+- Landscape controls + performance slice for POCO X6 Pro: floating joystick,
+  tap-to-move/mine, pinch zoom, right-side action buttons.
+- Playable loop: mine → Extractor/Smelter → craft Ember Key → warp to
+  Ember Hollow → harvest → return free → install ship parts via questbook.
+- Stress test 500/1k/2.5k/5k GPU-instanced items with FPS/frame-ms HUD.
+- APK: `com.neocube.unity` v0.2 (code 2), ARM64 IL2CPP, minSdk 25,
+  targetSdk 36, debug-signed, no internet permission. APK not in repo.
