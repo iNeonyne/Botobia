@@ -4,89 +4,89 @@
   "channel": "dev",
   "publishedAt": "2026-12-25",
   "latest": {
-    "version": "0.4.2",
-    "versionCode": 8,
+    "version": "0.4.5",
+    "versionCode": 11,
     "minVersionCode": 0,
     "mandatory": false,
     "publishedAt": "2026-12-25",
-    "notes": "Botobia v0.4.2 dome factory town, models, audio, 60fps, Grand Forge, party guards.",
-    "releaseNotes": "Bigger dome factory town, Blender models in game, belts+power cables, music/SFX, 30/60/120 FPS, pack-first updater. Small pack first; APK only on explicit confirm. LOCAL DRAFT - not published.",
+    "notes": "Botobia v0.4.5: dome removed, factory floor edge-to-edge, empty plot start, starter kit, build palette machines/belts/power/decor with costs.",
+    "releaseNotes": "Empty-plot sandbox: place kit machines free, extra copies/decor cost mats, ghost/rotate/undo/delete/move. Pack v7 first; APK only on explicit confirm.",
     "apk": {
-      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/Botobia-v0.4.2.apk",
-      "sizeBytes": 22786078,
-      "sha256": "426b1c2d273eead5b35ed2ca6f261e1f77d1ad94cfd84e706b2f9876f8433381"
+      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/Botobia-v0.4.5.apk",
+      "sizeBytes": 22775418,
+      "sha256": "c0a24658fc36e224224b0c6142d6f04ea3d06f97272f8c77259b65ae452dad23"
     },
     "contentPacks": [
       {
         "name": "data",
-        "version": "4",
-        "sizeBytes": 646,
-        "sha256": "bf920a7c323ff6125076d4818e04d6be65bdcc42f7b303f5e9441b8a2b9814d3",
-        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/sample-pack-v4.zip",
+        "version": "7",
+        "sizeBytes": 445,
+        "sha256": "7cdb781d954dc55a8b2f851e5cf98d8ad05a44fc818a0aa289c0aa29fcce8586",
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v7.zip",
         "required": false,
-        "minCode": 7
+        "minCode": 10
       }
     ]
   },
   "contentPacks": [
     {
       "name": "data",
-      "version": "4",
-      "sizeBytes": 646,
-      "sha256": "bf920a7c323ff6125076d4818e04d6be65bdcc42f7b303f5e9441b8a2b9814d3",
-      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/sample-pack-v4.zip",
+      "version": "7",
+      "sizeBytes": 445,
+      "sha256": "7cdb781d954dc55a8b2f851e5cf98d8ad05a44fc818a0aa289c0aa29fcce8586",
+      "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v7.zip",
       "required": false,
-      "minCode": 7
+      "minCode": 10
     }
   ],
   "channels": {
     "dev": {
-      "version": "0.4.2",
-      "versionCode": 8,
+      "version": "0.4.5",
+      "versionCode": 11,
       "minVersionCode": 0,
       "mandatory": false,
       "publishedAt": "2026-12-25",
-      "notes": "Botobia v0.4.2 dome factory town, models, audio, 60fps, Grand Forge, party guards.",
-      "releaseNotes": "Bigger dome factory town, Blender models in game, belts+power cables, music/SFX, 30/60/120 FPS, pack-first updater. Small pack first; APK only on explicit confirm. LOCAL DRAFT - not published.",
+      "notes": "Botobia v0.4.5: dome removed, factory floor edge-to-edge, empty plot start, starter kit, build palette machines/belts/power/decor with costs.",
+      "releaseNotes": "Empty-plot sandbox: place kit machines free, extra copies/decor cost mats, ghost/rotate/undo/delete/move. Pack v7 first; APK only on explicit confirm.",
       "apk": {
-        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/Botobia-v0.4.2.apk",
-        "sizeBytes": 22786078,
-        "sha256": "426b1c2d273eead5b35ed2ca6f261e1f77d1ad94cfd84e706b2f9876f8433381"
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/Botobia-v0.4.5.apk",
+        "sizeBytes": 22775418,
+        "sha256": "c0a24658fc36e224224b0c6142d6f04ea3d06f97272f8c77259b65ae452dad23"
       },
       "contentPacks": [
         {
           "name": "data",
-          "version": "4",
-          "sizeBytes": 646,
-          "sha256": "bf920a7c323ff6125076d4818e04d6be65bdcc42f7b303f5e9441b8a2b9814d3",
-          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/sample-pack-v4.zip",
+          "version": "7",
+          "sizeBytes": 445,
+          "sha256": "7cdb781d954dc55a8b2f851e5cf98d8ad05a44fc818a0aa289c0aa29fcce8586",
+          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v7.zip",
           "required": false,
-          "minCode": 7
+          "minCode": 10
         }
       ]
     },
     "stable": {
-      "version": "0.4.2",
-      "versionCode": 8,
+      "version": "0.4.5",
+      "versionCode": 11,
       "minVersionCode": 0,
       "mandatory": false,
       "publishedAt": "2026-12-25",
-      "notes": "Botobia v0.4.2 dome factory town, models, audio, 60fps, Grand Forge, party guards.",
-      "releaseNotes": "Bigger dome factory town, Blender models in game, belts+power cables, music/SFX, 30/60/120 FPS, pack-first updater. Small pack first; APK only on explicit confirm. LOCAL DRAFT - not published.",
+      "notes": "Botobia v0.4.5: dome removed, factory floor edge-to-edge, empty plot start, starter kit, build palette machines/belts/power/decor with costs.",
+      "releaseNotes": "Empty-plot sandbox: place kit machines free, extra copies/decor cost mats, ghost/rotate/undo/delete/move. Pack v7 first; APK only on explicit confirm.",
       "apk": {
-        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/Botobia-v0.4.2.apk",
-        "sizeBytes": 22786078,
-        "sha256": "426b1c2d273eead5b35ed2ca6f261e1f77d1ad94cfd84e706b2f9876f8433381"
+        "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/Botobia-v0.4.5.apk",
+        "sizeBytes": 22775418,
+        "sha256": "c0a24658fc36e224224b0c6142d6f04ea3d06f97272f8c77259b65ae452dad23"
       },
       "contentPacks": [
         {
           "name": "data",
-          "version": "4",
-          "sizeBytes": 646,
-          "sha256": "bf920a7c323ff6125076d4818e04d6be65bdcc42f7b303f5e9441b8a2b9814d3",
-          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.2/sample-pack-v4.zip",
+          "version": "7",
+          "sizeBytes": 445,
+          "sha256": "7cdb781d954dc55a8b2f851e5cf98d8ad05a44fc818a0aa289c0aa29fcce8586",
+          "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.4.5/sample-pack-v7.zip",
           "required": false,
-          "minCode": 7
+          "minCode": 10
         }
       ]
     }
