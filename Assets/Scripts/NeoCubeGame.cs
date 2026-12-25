@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// NeoCube — new-design prototype v0.2.
-/// Voxel factory inside a warping cube. Albion-style controls (joystick +
-/// tap-to-move + tap-to-interact), questbook with the goal of building a
+/// NeoCube — new-design prototype v0.3.
+/// Voxel factory inside a warping cube. Albion-style controls (joystick
+/// movement only + tap-to-interact in range), questbook with the goal of building a
 /// spaceship, dimensions unlocked by crafting Vector Keys.
 /// No tower defence, no instability/greed, no idle/offline. Active play only.
 /// Everything is code-generated voxel-cube primitives (teal/cyan + orange).
@@ -41,8 +41,7 @@ public class NeoCubeGame : MonoBehaviour
 
     // ---------- player ----------
     Transform neo, neoBody, armL, armR, legL, legR;
-    Vector3 moveTarget; bool hasTarget;
-    Node targetNode;
+    Node targetNode; // in-range mining target only; no tap-to-move
     float walkPhase, mineTimer, mineAnim;
     Vector2 joyVec; int joyTouchId = -1; Vector2 joyOrigin;
     float pinchDist;
@@ -73,7 +72,7 @@ public class NeoCubeGame : MonoBehaviour
     {
         switch (quest)
         {
-            case 0: return $"Mine Iron Ore by hand  {Mathf.Min(minedIron, 10)}/10  (tap an orange-flecked rock)";
+            case 0: return $"Mine Iron Ore by hand  {Mathf.Min(minedIron, 10)}/10  (joystick to an orange-flecked rock, then Mine)";
             case 1: return "Build an Extractor  (Build button, 10 Iron Ore)";
             case 2: return $"Build a Smelter and make Iron Plates  {Mathf.Min(platesMade, 5)}/5";
             case 3: return "Craft the Ember Key  (Craft: 5 Plates + 3 Copper Ore)";
@@ -109,7 +108,6 @@ public class NeoCubeGame : MonoBehaviour
         BuildNeo();
         ApplyDimension(0, true);
         neo.position = new Vector3(0, 0, 3.5f);
-        moveTarget = neo.position;
         cam.transform.position = new Vector3(0, 18f, 17f);
         ShowToast("Welcome, Neo. Your cube is your factory — and your way home is that ship.");
     }
@@ -272,7 +270,7 @@ public class NeoCubeGame : MonoBehaviour
     void ApplyDimension(int dim, bool first = false)
     {
         dimension = dim;
-        targetNode = null; hasTarget = false; mineTimer = 0;
+        targetNode = null; mineTimer = 0;
         for (int i = nodeRoot.childCount - 1; i >= 0; i--) Destroy(nodeRoot.GetChild(i).gameObject);
         nodes.Clear();
         if (dim == 0)
@@ -553,7 +551,7 @@ public class NeoCubeGame : MonoBehaviour
         {
             var a = Input.GetTouch(0); var b = Input.GetTouch(1);
             float d = Vector2.Distance(a.position, b.position);
-            if (pinchDist > 0) camDist = Mathf.Clamp(camDist * pinchDist / Mathf.Max(d, 1f), 10f, 30f); hasTarget = false; targetNode = null;
+            if (pinchDist > 0) camDist = Mathf.Clamp(camDist * pinchDist / Mathf.Max(d, 1f), 10f, 30f); targetNode = null;
             pinchDist = d;
             joyTouchId = -1; joyVec = Vector2.zero;
             return;
@@ -575,7 +573,7 @@ public class NeoCubeGame : MonoBehaviour
                 var delta = (t.position - joyOrigin) / (Screen.height * 0.09f);
                 if (delta.magnitude < 0.18f) joyVec = Vector2.zero;          // deadzone
                 else joyVec = Vector2.ClampMagnitude(delta, 1f);
-                hasTarget = false; targetNode = null;
+                targetNode = null;
             }
             else if ((t.phase == TouchPhase.Ended || t.phase == TouchPhase.Canceled) && t.fingerId == joyTouchId)
             { joyTouchId = -1; joyVec = Vector2.zero; }
@@ -612,18 +610,18 @@ public class NeoCubeGame : MonoBehaviour
             }
             return;
         }
+        // No tap-to-move (v0.3): tapping only interacts. A node can be
+        // selected for mining only when Neo is already in range; ground
+        // taps do nothing. Movement is joystick-only.
         if (best != null)
         {
-            targetNode = best; hasTarget = true;
-            moveTarget = best.pos;
-            ShowMarker(best.pos);
-            return;
-        }
-        if (GroundPoint(ray, out var p))
-        {
-            p.x = Mathf.Clamp(p.x, -7.4f, 7.4f); p.z = Mathf.Clamp(p.z, -7.4f, 7.4f); p.y = 0;
-            moveTarget = p; hasTarget = true; targetNode = null;
-            ShowMarker(p);
+            var toBest = best.pos - neo.position; toBest.y = 0;
+            if (toBest.magnitude <= 1.45f)
+            {
+                targetNode = best;
+                ShowMarker(best.pos);
+            }
+            else ShowToast("Walk closer with the joystick, then tap Mine.");
         }
     }
     bool GroundPoint(Ray ray, out Vector3 p)
@@ -652,13 +650,20 @@ public class NeoCubeGame : MonoBehaviour
         Vector3 desired = Vector3.zero;
         const float speed = 5.2f;
         if (joyVec.sqrMagnitude > 0.001f)
-            desired = new Vector3(joyVec.x, 0, joyVec.y) * speed;
-        else if (hasTarget)
         {
-            var to = moveTarget - neo.position; to.y = 0;
-            float stop = targetNode != null ? 1.25f : 0.15f;
-            if (to.magnitude > stop) desired = to.normalized * speed * Mathf.Clamp01(to.magnitude / 1.2f + 0.35f);
-            else if (targetNode == null) hasTarget = false;
+            // Camera-relative movement (v0.3 mirror fix). Camera sits at
+            // focus + (0, +y, +z) looking toward -z, so screen-up on the
+            // ground is camera-forward projected to XZ (0,0,-1) and
+            // screen-right is camera-right projected to XZ (1,0,0).
+            // v0.2 used world (joy.x, 0, joy.y): joystick-up (+y) moved
+            // +z, i.e. toward the camera / down-screen — mirrored.
+            // Projecting the real camera basis keeps signs correct for
+            // any camera yaw: up = away/up-screen, right = right-screen.
+            var camFwd = cam.transform.forward; camFwd.y = 0;
+            var camRight = cam.transform.right; camRight.y = 0;
+            if (camFwd.sqrMagnitude < 0.0001f) camFwd = Vector3.back;
+            if (camRight.sqrMagnitude < 0.0001f) camRight = Vector3.right;
+            desired = (camRight.normalized * joyVec.x + camFwd.normalized * joyVec.y) * speed;
         }
         // smooth acceleration, no jitter, no lag: critically-damped approach
         velocity = Vector3.Lerp(velocity, desired, 1f - Mathf.Exp(-14f * dt));
@@ -699,7 +704,7 @@ public class NeoCubeGame : MonoBehaviour
                         SpawnNodes(targetNode.res, 1,
                             dimension == 0 ? new Color(0.45f, 0.42f, 0.45f) : new Color(0.28f, 0.2f, 0.22f),
                             targetNode.res == Res.CopperOre ? Teal : Orange);
-                        targetNode = null; hasTarget = false;
+                        targetNode = null;
                     }
                     else Give(targetNode.res, 1, neo.position);
                 }
@@ -901,7 +906,8 @@ public class NeoCubeGame : MonoBehaviour
             float d = Vector3.Distance(n.pos, neo.position);
             if (d < bd) { bd = d; best = n; }
         }
-        if (best != null) { targetNode = best; hasTarget = true; moveTarget = best.pos; ShowMarker(best.pos); }
+        if (best != null && bd <= 1.45f) { targetNode = best; ShowMarker(best.pos); }
+        else ShowToast("No node in range — walk closer with the joystick.");
     }
 
     void DrawPanel(float W, float H, float u)

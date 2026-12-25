@@ -1,27 +1,24 @@
-# NeoCube
-
-A mobile factory game inside a cube that warps between dimensions to harvest resources. Voxel art, Albion-style controls, questbook with the overarching goal of building a spaceship. Dimensions are unlocked by crafting Vector Keys. **Completely free — no ads, no IAP.**
-
-This private repo is a source mirror (not CI). Design/research docs live in [`docs/research/`](docs/research/). Placeholder art direction: CC0 Kenney kits, recoloured toward voxel style (not yet imported in this slice; current art is code-generated voxel primitives).
-
-## New-design prototype v0.2
+# NeoCube — new-design prototype v0.3
 
 Small Unity 6 prototype to test **controls and performance** on a phone
 (target: POCO X6 Pro 5G), reflecting the locked design: voxel art,
 Albion-style controls, questbook → build a spaceship, dimensions unlocked
 by crafting Vector Keys. No tower defence, no greed/instability, no idle.
 
-- Package `com.neocube.unity`, version 0.2 (code 2), landscape, ARM64 IL2CPP,
+- Package `com.neocube.unity`, version 0.3 (code 3), landscape, ARM64 IL2CPP,
   minSdk 25, targetSdk 36, debug-signed, no internet permission.
 - Editor: Unity 6000.3.31f1 (Unity 6.3 LTS) + Android Build Support.
 - All art is code-generated voxel-cube primitives (teal/cyan + orange).
-  CC0 Kenney kits are staged locally for later; not imported in this slice.
+  CC0 Kenney kits are staged at `~/workspace/neocube-assets/cc0/` for later;
+  not imported in this slice (zero-friction rule).
 
 ## Controls (test these)
 
-- **Left joystick** (floating, deadzone, smooth accel): move Neo.
-- **Tap ground**: walk there (cyan marker). **Tap a rock**: walk + auto-mine.
-- **⛏ Mine** button: mine nearest node. **Pinch**: zoom. Camera follows smoothly.
+- **Left joystick** (floating, deadzone, smooth accel): move Neo — the ONLY movement.
+  Camera-relative: up = away/up-screen, right = right-screen (v0.3 mirror fix).
+- **Tap-to-move removed** (v0.3, device feedback). Tap a rock in range or
+  **Mine** button: mine it. Out of range: walk closer first.
+- **Pinch**: zoom. Camera follows smoothly.
 - Right buttons: Craft / Build / Quests / Warp (big touch targets).
 
 ## Playable loop (~5–10 min)
@@ -43,15 +40,16 @@ the cube — walk, mine and pinch at each level and note where FPS drops.
 
 - `Assets/Scripts/NeoCubeGame.cs` — the whole prototype.
 - `Assets/Editor/NeoCubeBuild.cs` — scene creation + Android build.
+- `backup-old/NeoCubePrototype.cs.txt` — old performance prototype (retired).
 
 ## Build (headless)
 
 ```bash
-<Unity>/Editor/Unity -batchmode -quit -nographics \
-  -projectPath <path-to-this-repo> \
+~/workspace/unity-toolchain/editors/6000.3.31f1/Editor/Unity -batchmode -quit -nographics \
+  -projectPath ~/workspace/neocube-unity \
   -executeMethod NeoCubeBuild.BuildAndroidCommandLine \
-  -buildOutput <output>/NeoCubeUnity.apk \
-  -logFile <output>/build.log
+  -buildOutput ~/workspace/your_files/NeoCubeUnity.apk \
+  -logFile ~/workspace/neocube-unity/build.log
 ```
 
 Licence: Unity Personal via signed-in Unity ID (Hub/CLI). Never share
@@ -59,11 +57,8 @@ your Unity password in chat.
 
 ## Changelog
 
-### v0.2 — prototype APK built (2026-12-25)
-- Landscape controls + performance slice for POCO X6 Pro: floating joystick,
-  tap-to-move/mine, pinch zoom, right-side action buttons.
-- Playable loop: mine → Extractor/Smelter → craft Ember Key → warp to
-  Ember Hollow → harvest → return free → install ship parts via questbook.
-- Stress test 500/1k/2.5k/5k GPU-instanced items with FPS/frame-ms HUD.
-- APK: `com.neocube.unity` v0.2 (code 2), ARM64 IL2CPP, minSdk 25,
-  targetSdk 36, debug-signed, no internet permission. APK not in repo.
+- **v0.3** — Removed tap-to-move (joystick-only movement); fixed mirrored
+  joystick (camera-relative movement: up = away from camera). Tap/Mine
+  only interact in range. Performance unchanged (good on POCO X6 Pro).
+- **v0.2** — New-design slice: landscape voxel cube, joystick/tap controls,
+  questbook + ship scaffold, Ember Key warp, stress test HUD.
