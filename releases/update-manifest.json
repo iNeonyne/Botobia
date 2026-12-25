@@ -14,7 +14,7 @@
     "contentPacks": [
       {
         "name": "sample",
-        "version": 1,
+        "version": "1",
         "sizeBytes": 392,
         "sha256": "2eb3bc4e9f1fe72788b2857d4786b879a1ba897201a69cefc79676bf9bebf1a8",
         "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.1.0/sample-pack-v1.zip"
@@ -24,7 +24,7 @@
   "contentPacks": [
     {
       "name": "sample",
-      "version": 1,
+      "version": "1",
       "sizeBytes": 392,
       "sha256": "2eb3bc4e9f1fe72788b2857d4786b879a1ba897201a69cefc79676bf9bebf1a8",
       "url": "https://github.com/iNeonyne/Botobia/releases/download/v0.1.0/sample-pack-v1.zip"
